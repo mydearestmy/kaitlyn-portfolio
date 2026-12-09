@@ -133,7 +133,11 @@
         ? '<div class="proj-imgs' +
           (s.layout === "three" ? " three" : "") +
           (s.equal ? " equal" : "") +
-          '">' +
+          '"' +
+          (s.ratio && /^\d+\/\d+$/.test(s.ratio)
+            ? ' style="--ar:' + s.ratio + '"'
+            : "") +
+          ">" +
           images.map((im) => fig(im, p.title)).join("") +
           "</div>"
         : "";
@@ -141,14 +145,20 @@
       (s.groups || [])
         .map(
           (g, n) =>
-            '<div class="proj-group"><p class="proj-gk">Reference ' +
+            '<div class="proj-group"><p class="proj-gk">' +
+            esc(g.tag || "Reference") +
+            " " +
             String(n + 1).padStart(2, "0") +
             (g.credit ? " · " + esc(g.credit) : "") +
             '</p><h3 class="proj-gh">' +
             esc(g.title) +
             "</h3>" +
             paras(g.text, "proj-st") +
-            grid(g.images, s) +
+            grid(g.images, {
+              layout: g.layout || s.layout,
+              equal: g.equal !== undefined ? g.equal : s.equal,
+              ratio: g.ratio || s.ratio,
+            }) +
             "</div>",
         )
         .join("");

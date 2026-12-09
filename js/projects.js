@@ -15,7 +15,8 @@
 //   sections (add equal: true to make every image in the section the same 16:9 size; add layout: 'three' to a section for a 3-column row of portrait 3:4 photos)
 //   sections case-study blocks (like the reference site): [{ label: 'problem', heading: 'Big statement', text: 'Paragraph(s)',
 //              images: [{ src: 'assets/a.jpg', alt: '...', wide: true }, { src: 'assets/b.jpg', alt: '...' }] }, ...]
-//   groups   inside a section: [{ title, credit, text, images }] for sub-blocks, plus after: [paragraphs] shown below them
+//   groups   inside a section: [{ tag, title, credit, text, images, layout, ratio }] for sub-blocks, plus after: [paragraphs] shown below them
+//   ratio    on a section or group with equal: true, e.g. '4/3', '1/1' (default '16/9')
 //   credits  optional list of small thank-you / credit paragraphs at the end
 const H = "assets/hutton/";
 const im = (f, alt, caption, wide) => ({
@@ -24,6 +25,8 @@ const im = (f, alt, caption, wide) => ({
   caption,
   wide,
 });
+const MB = "assets/memorybox/";
+const mi = (f, alt, caption) => ({ src: MB + f + ".jpg", alt, caption });
 const ASSETS =
   "https://raw.githubusercontent.com/mydearestmy/kaitlyn-s-digital-canvas/main/src/assets/";
 
@@ -33,15 +36,236 @@ window.PROJECTS = [
     title: "Memory Box",
     label: "University project",
     cover: "assets/memorybox_cover.png",
-    hero: ASSETS + "memory-box.png",
+    hero: MB + "hero.jpg",
     year: "2024",
     role: "3D Designer",
-    tools: "Blender",
+    tools: "",
     details: [
       "Memory Box is an interactive art exhibition based on modern media perceptions of memories and nostalgia, with concepts such as anemoia — nostalgia for a past you never experienced, a term coined in 2014 — and the re-imagined perceptions of liminal space into something almost horror-centric. With the concept of a “good old time” a constant throughout history, but now more prevalent than ever in a pessimistic modern world, it becomes a compelling theme to anchor a project on. We went in a psychological horror direction, and much like many absurd, abstract contemporary exhibitions, we wanted to present our concepts in a truly unexpected way.",
+      "Opening on 24 May 2024 in Ho Chi Minh City, Memory Box was imagined as four connected installations, promoted by a website covering the programme, location, tickets and a small merchandise store.",
     ],
     video: "cNgciOb9ISM",
-    images: [],
+    sections: [
+      {
+        label: "research",
+        heading: "What makes a memory feel real",
+        layout: "three",
+        equal: true,
+        ratio: "4/3",
+        text: [
+          "Before designing anything, the team researched the objects and spaces that trigger nostalgia: the toys we outgrow, the liminal places that feel familiar but unreal, and the small keepsakes people store in memory boxes.",
+        ],
+        groups: [
+          {
+            tag: "Research",
+            title: "Build-A-Bear",
+            text: [
+              "Childhood toys hold emotional connections, offer comfort and reassurance, and keep a thread to our past selves. That became the starting point for building a version of yourself out of mismatched parts.",
+            ],
+            images: [
+              mi("bab-1", "Plush toys"),
+              mi("bab-2", "Collection of stuffed animals"),
+              mi("bab-3", "Plush toys"),
+            ],
+          },
+          {
+            tag: "Research",
+            title: "Liminal space",
+            text: [
+              "A liminal space is a transitional place that feels uncomfortable because it is both familiar and absent. Emptiness, repetition and odd placement make it feel frozen in a time you can’t return to, which is the mood the team wanted.",
+            ],
+            images: [
+              mi("liminal-1", "Empty hotel corridor"),
+              mi("liminal-2", "Empty room with chairs"),
+              mi("liminal-3", "Empty corridor"),
+            ],
+          },
+          {
+            tag: "Research",
+            title: "Buy back childhood",
+            text: [
+              "A typewriter, troll dolls and a Polaroid SX-70 stood in for objects many people grew up around. They suggested a marketplace where visitors can buy back what they thought they had lost.",
+            ],
+            images: [
+              mi("buyback-1", "Red typewriter"),
+              mi("buyback-2", "Troll dolls"),
+              mi("buyback-3", "Polaroid SX-70 camera"),
+            ],
+          },
+          {
+            tag: "Research",
+            title: "Memory boxes",
+            text: [
+              "Memory boxes gather objects around a theme without explaining them, prompting reminiscence and conversation, especially with older people. This inspired the exhibition’s final collective box.",
+            ],
+            images: [
+              mi("memboxes-1", "Box of keepsakes"),
+              mi("memboxes-2", "Commemorative mug"),
+              mi("memboxes-3", "Clothespin dolls"),
+            ],
+          },
+        ],
+      },
+      {
+        label: "moodboard",
+        heading: "Dark, nostalgic, a little uncanny",
+        text: [
+          "The look is dark and uncanny: a horror-leaning art style in black and white with a single pop of red, and a modern layout that nods to retro and vintage aesthetics.",
+        ],
+        images: [
+          mi("moodboard-1", "Moodboard: website and art style references"),
+          mi("moodboard-2", "Moodboard: atmospheric memory references"),
+        ],
+      },
+      {
+        label: "exhibition",
+        heading: "Four installations",
+        layout: "three",
+        equal: true,
+        ratio: "1/1",
+        text: [
+          "Visitors move through four displays that invite them to see, touch, hear and play with memory.",
+        ],
+        groups: [
+          {
+            tag: "Exhibition",
+            title: "A Self Build",
+            text: [
+              "Inspired by Build-A-Bear, visitors build an image of themselves from spare parts that have to adapt to one another: mismatched, interchangeable, yet irreplaceable.",
+            ],
+            images: [
+              mi("inst-self", "A Self Build"),
+              mi("inst-build", "Build, facial parts collage"),
+            ],
+          },
+          {
+            tag: "Exhibition",
+            title: "Recognition & Liminality",
+            text: [
+              "Visitors stab a pin into every odd image of liminality that feels nostalgic. Every red pin “bleeds” the image, as common memories of places that never existed flood the wall and the mind.",
+            ],
+            images: [
+              mi("inst-recog", "Polaroid of a playground"),
+              mi("inst-pin", "Red pins"),
+            ],
+          },
+          {
+            tag: "Exhibition",
+            title: "Buy Back Childhood",
+            text: [
+              "A marketplace that sells childhood back to those who want to buy back what they thought was lost. The broken little mementos can’t be bought with money: it is a memory for a memory.",
+            ],
+            images: [mi("inst-buyback", "Polaroid camera")],
+          },
+          {
+            tag: "Exhibition",
+            title: "Memory Box",
+            text: [
+              "The final display. Visitors drop a memory they have held close or far into a collective box: short writings, Polaroid photos, little mismatched mementos. Once it is filled, the memories are buried at exactly 9PM for all to see.",
+            ],
+            images: [mi("inst-final", "The final display")],
+          },
+        ],
+      },
+      {
+        label: "process",
+        heading: "Designing the website",
+        text: [
+          "The exhibition also lives online, so the team designed a promotional website for it. It started with brainstorming and proposals, moved through low- and mid-fidelity wireframes with desktop and iPhone grids, then into high-fidelity layouts that bring in the art assets, a parallax landing page and a merch store.",
+        ],
+        images: [
+          mi(
+            "process-brainstorm",
+            "Brainstorming and initial idea",
+            "Brainstorming",
+          ),
+          mi("process-lowfi", "Low fidelity wireframes", "Low fidelity"),
+          mi("process-midfi", "Mid fidelity layout", "Mid fidelity"),
+          mi("process-assets", "Art assets", "Assets"),
+          mi(
+            "process-hifi-1",
+            "High fidelity desktop layout",
+            "High fidelity: desktop",
+          ),
+          mi(
+            "process-hifi-2",
+            "High fidelity desktop layout, merch and contributors",
+            "High fidelity: merch and contributors",
+          ),
+        ],
+      },
+      {
+        label: "final website",
+        heading: "The final website",
+        layout: "three",
+        equal: true,
+        text: [
+          "The finished design runs from a parallax landing page through the programme, map, ticketing and merch store, in a desktop layout and a matching iPhone layout.",
+        ],
+        groups: [
+          {
+            tag: "Design",
+            title: "Desktop",
+            ratio: "16/9",
+            images: [
+              mi("site-landing", "Landing page"),
+              mi("site-about", "About"),
+              mi("site-program", "Program"),
+              mi("site-buyback", "Buy back childhood"),
+              mi("site-location", "Location"),
+              mi("site-tickets", "Tickets"),
+            ],
+          },
+          {
+            tag: "Design",
+            title: "iPhone",
+            ratio: "1/2",
+            images: [
+              mi("iphone-1", "iPhone landing page"),
+              mi("iphone-2", "iPhone menu"),
+              mi("iphone-3", "iPhone about"),
+              mi("iphone-4", "iPhone program"),
+              mi("iphone-5", "iPhone location"),
+            ],
+          },
+        ],
+      },
+      {
+        label: "merch",
+        heading: "A peculiar collection of mementos",
+        layout: "three",
+        equal: true,
+        ratio: "1/1",
+        text: [
+          "A small merch store lets visitors take a memory home: a signed art print, a miniature Build-A-Self kit, a “bad adviser” magic eye ball, a cat paw back scratcher, and Polaroid film for storing memories.",
+          "Everything is made in house by order, and all profit goes toward future indie installations by TEAM21.",
+        ],
+        images: [
+          mi("merch-print", "Memory Box art print", "Memory Box art print"),
+          mi(
+            "merch-kit",
+            "Personal Build-A-Self kit",
+            "Personal Build-A-Self kit",
+          ),
+          mi("merch-eyeball", "Magic eye ball", "Magic eye ball"),
+          mi(
+            "merch-polaroid",
+            "Polaroid film to a dream",
+            "Polaroid film to a dream",
+          ),
+          mi(
+            "merch-catpaw",
+            "Cat paw back scratcher",
+            "Cat paw back scratcher",
+          ),
+        ],
+      },
+    ],
+    credits: [
+      "Group project by TEAM21 for Digital Media Studio 2: Collaboration (GRAP2589), School of Communication & Design, RMIT University Vietnam, 2024.",
+      "Team: Vo Mai Anh, Hoang Ha, Nguyen Trong Tin, Nguyen Hoai Nam and Kaitlyn.",
+      "With thanks to everyone who supported the team through merchandise sales.",
+    ],
   },
   {
     slug: "photography",
@@ -51,7 +275,7 @@ window.PROJECTS = [
     hero: ASSETS + "photograph.jpg",
     year: "2025",
     role: "Photographer",
-    tools: "Sony A7III",
+    tools: "",
     details: [
       "A personal photography series capturing candid moments, quiet emotions, and the beauty found in everyday life. Each frame is an attempt to slow down and find meaning in the fleeting — light, shadow, and the spaces in between.",
     ],

@@ -958,11 +958,11 @@ h1 {
   grid-template-columns: repeat(3, 1fr);
 }
 .proj-imgs.equal img {
-  aspect-ratio: 16/9;
+  aspect-ratio: var(--ar, 16/9);
   object-fit: cover;
 }
 .proj-imgs.equal .ph {
-  aspect-ratio: 16/9;
+  aspect-ratio: var(--ar, 16/9);
 }
 .proj-imgs .wide .ph,
 .gallery .wide .ph {
