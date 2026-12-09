@@ -1,47 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About — Kaitlyn</title>
-<meta name="description" content="Kaitlyn is a digital media creator crafting immersive 3D, motion, and web experiences.">
-<meta property="og:title" content="Kaitlyn — Digital Media Designer">
-<meta property="og:description" content="Portfolio of Kaitlyn — 3D modeling, rendering, motion design, videography, and web design.">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<div class="loader" aria-hidden="true"><span>Kaitlyn</span></div>
-
-<header class="nav" id="nav">
-  <a class="wordmark" href="index.html">Kaitlyn</a>
-  <nav aria-label="Main">
-    <a href="about.html" aria-current="page">About</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a>
-  </nav>
-</header>
-
-<main id="top">
-  <section class="hero">
-    <div class="hero-text">
-      <h1><span class="line"><span class="line-in">About me</span></span></h1>
-      <p class="big rise">I work across digital media, exploring ideas and shaping them into clear, well-crafted outcomes. I enjoy the process of refining details and bringing everything together into something cohesive and engaging.</p>
-      <p class="lede rise">A digital media creator driven to craft immersive and emotionally resonant experiences.</p>
-      <a class="btn rise" href="index.html#projects"><span>See my projects</span></a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Kaitlyn</title>
+    <meta
+      name="description"
+      content="Kaitlyn is a digital media creator crafting immersive 3D, motion, and web experiences."
+    />
+    <meta property="og:title" content="Kaitlyn — Digital Media Designer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Kaitlyn — 3D modeling, rendering, motion design, videography, and web design."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Noto+Sans+KR:wght@900&family=Noto+Sans+SC:wght@900&family=Noto+Serif+SC:wght@900&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="rough" x="-10%" y="-25%" width="120%" height="150%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".035"
+          numOctaves="2"
+          result="n"
+        />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="5" />
+      </filter>
+    </svg>
+    <div class="loader" aria-hidden="true">
+      <img src="assets/logo.svg" alt="" />
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="parallax" id="parallax">
-        <div class="record" id="heroRecord">
-          <div class="label"><svg viewBox="0 0 100 100"><defs><path id="ring" d="M50 50 m-34 0 a34 34 0 1 1 68 0 a34 34 0 1 1 -68 0"/></defs><text><textPath href="#ring">KAITLYN • DIGITAL MEDIA • PORTFOLIO •</textPath></text></svg></div>
+
+    <header class="nav" id="nav">
+      <a class="wordmark" href="index.html" aria-label="Kaitlyn — home"
+        ><img src="assets/logo.svg" alt="Kaitlyn"
+      /></a>
+      <nav aria-label="Main">
+        <a href="about.html" aria-current="page">About</a
+        ><a href="index.html#projects">Projects</a
+        ><a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="about-page">
+        <div class="wrap about-grid">
+          <div class="about-text">
+            <h1>
+              <span class="line"
+                ><span class="line-in">born in Hanoi,</span></span
+              ><span class="line"
+                ><span class="line-in"
+                  >designed in Melbourne.<span
+                    class="stamp"
+                    lang="zh-Hant"
+                    aria-hidden="true"
+                    >關於</span
+                  ></span
+                ></span
+              >
+            </h1>
+            <p class="big rise">
+              I'm a digital designer who believes beautiful things should work
+              just as hard as they look. I'm drawn to the intersection of
+              aesthetics and problem-solving, where good ideas become meaningful
+              experiences.
+            </p>
+            <div class="story rise">
+              <p>
+                I've loved art for as long as I can remember. As I grew, I
+                realised I wanted my work to do more than simply look good. I
+                wanted it to be useful, intuitive, and meaningful to the people
+                experiencing it.
+              </p>
+              <p>
+                That curiosity eventually took me to Melbourne, where I pursued
+                my interest in design and graduated from RMIT University with a
+                degree in Digital Media Design. Since then, I've continued
+                exploring ways to bring creativity, interaction, and
+                storytelling together through digital experiences.
+              </p>
+              <p>
+                More recently, I've found myself drawn to animation, a new
+                creative playground where I can experiment with movement and
+                bring ideas to life in an entirely different way.
+              </p>
+            </div>
+            <p class="sign rise">
+              Mostly, I make things for the love of the game.
+            </p>
+            <a class="btn rise" href="index.html#projects"
+              ><span>See my projects</span></a
+            >
+          </div>
+
+          <!-- YOUR PHOTO: save it as assets/kaitlyn.jpg (square-ish photo works best) -->
+          <div class="portrait rise">
+            <img
+              src="assets/kaitlyn.jpg"
+              alt="Portrait of Kaitlyn"
+              onerror="this.remove()"
+            />
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
-</main>
+      </section>
+    </main>
 
-<footer class="wrap foot"><span>© <span id="year">2026</span> Kaitlyn</span><span>Digital media designer</span></footer>
-<script src="js/main.js"></script>
-</body>
+    <footer class="wrap foot">
+      <span>© <span id="year">2026</span> Kaitlyn</span
+      ><span>Digital media designer</span>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>
