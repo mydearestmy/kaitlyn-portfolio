@@ -27,6 +27,13 @@ const im = (f, alt, caption, wide) => ({
 });
 const MB = "assets/memorybox/";
 const mi = (f, alt, caption) => ({ src: MB + f + ".jpg", alt, caption });
+const C = "assets/compactd/";
+const ci = (f, alt, caption, wide) => ({
+  src: C + f + ".jpg",
+  alt,
+  caption,
+  wide,
+});
 const ASSETS =
   "https://raw.githubusercontent.com/mydearestmy/kaitlyn-s-digital-canvas/main/src/assets/";
 
@@ -39,10 +46,10 @@ window.PROJECTS = [
     hero: MB + "hero.jpg",
     year: "2024",
     role: "3D Designer",
-    tools: "",
+    tools: "Blender, Adobe Photoshop, Adobe Illustrator",
     details: [
-      "Memory Box is an interactive art exhibition based on modern media perceptions of memories and nostalgia, with concepts such as anemoia — nostalgia for a past you never experienced, a term coined in 2014 — and the re-imagined perceptions of liminal space into something almost horror-centric. With the concept of a “good old time” a constant throughout history, but now more prevalent than ever in a pessimistic modern world, it becomes a compelling theme to anchor a project on. We went in a psychological horror direction, and much like many absurd, abstract contemporary exhibitions, we wanted to present our concepts in a truly unexpected way.",
-      "Opening on 24 May 2024 in Ho Chi Minh City, Memory Box was imagined as four connected installations, promoted by a website covering the programme, location, tickets and a small merchandise store.",
+      "Memory Box is a fictional interactive art exhibition, and the festival-style website designed to promote it. The concept is based on modern media perceptions of memories and nostalgia, with concepts such as anemoia — nostalgia for a past you never experienced, a term coined in 2014 — and the re-imagined perceptions of liminal space into something almost horror-centric. With the concept of a “good old time” a constant throughout history, but now more prevalent than ever in a pessimistic modern world, it becomes a compelling theme to anchor a project on. We went in a psychological horror direction, and much like many absurd, abstract contemporary exhibitions, we wanted to present our concepts in a truly unexpected way.",
+      "The project was a group brief to invent a fictional festival or event, create its name and visual identity, and design a single-page interactive homepage for it, in both a desktop and an iPhone version. Our event is set to open on 24 May 2024 in Ho Chi Minh City as four connected installations, and the website covers the programme, location, tickets and a small merchandise store.",
     ],
     video: "cNgciOb9ISM",
     sections: [
@@ -124,7 +131,7 @@ window.PROJECTS = [
         equal: true,
         ratio: "1/1",
         text: [
-          "Visitors move through four displays that invite them to see, touch, hear and play with memory.",
+          "The exhibition is imagined as four displays that invite visitors to see, touch, hear and play with memory.",
         ],
         groups: [
           {
@@ -171,7 +178,7 @@ window.PROJECTS = [
         label: "process",
         heading: "Designing the website",
         text: [
-          "The exhibition also lives online, so the team designed a promotional website for it. It started with brainstorming and proposals, moved through low- and mid-fidelity wireframes with desktop and iPhone grids, then into high-fidelity layouts that bring in the art assets, a parallax landing page and a merch store.",
+          "The main deliverable was the website: a single-page interactive homepage promoting the fictional exhibition. It started with brainstorming and proposals, moved through low- and mid-fidelity wireframes with desktop and iPhone grids, then into high-fidelity layouts that bring in the art assets, a parallax landing page and a merch store.",
         ],
         images: [
           mi(
@@ -237,8 +244,8 @@ window.PROJECTS = [
         equal: true,
         ratio: "1/1",
         text: [
-          "A small merch store lets visitors take a memory home: a signed art print, a miniature Build-A-Self kit, a “bad adviser” magic eye ball, a cat paw back scratcher, and Polaroid film for storing memories.",
-          "Everything is made in house by order, and all profit goes toward future indie installations by TEAM21.",
+          "The website includes a merch store concept that lets visitors take a memory home: a signed art print, a miniature Build-A-Self kit, a “bad adviser” magic eye ball, a cat paw back scratcher, and Polaroid film for storing memories.",
+          "In the concept, everything is made in house by order, and all profit goes toward future indie installations by TEAM21.",
         ],
         images: [
           mi("merch-print", "Memory Box art print", "Memory Box art print"),
@@ -262,9 +269,8 @@ window.PROJECTS = [
       },
     ],
     credits: [
-      "Group project by TEAM21 for Digital Media Studio 2: Collaboration (GRAP2589), School of Communication & Design, RMIT University Vietnam, 2024.",
-      "Team: Vo Mai Anh, Hoang Ha, Nguyen Trong Tin, Nguyen Hoai Nam and Kaitlyn.",
-      "With thanks to everyone who supported the team through merchandise sales.",
+      "Group project by TEAM21 for Digital Media Studio 2: Collaboration (GRAP2589), School of Communication & Design, RMIT University Vietnam, 2024. The exhibition, its brand and its merchandise are fictional and were created for the course.",
+      "Team: Vo Mai Anh, Hoang Ha, Nguyen Trong Tin, Nguyen Hoai Nam and Nguyen Huong Tra My (Kaitlyn).",
     ],
   },
   {
@@ -313,7 +319,7 @@ window.PROJECTS = [
     hero: ASSETS + "glimpse-of-sydney.png",
     year: "2025",
     role: "Videographer & Editor",
-    tools: "",
+    tools: "Sony A7III, CapCut",
     details: [
       "A cinematography of Sydney through a personal lens — its harbour light, hidden laneways, and the quiet hum of urban life. This project documents the city not as a postcard, but as a living, breathing place full of texture and feeling.",
     ],
@@ -325,11 +331,253 @@ window.PROJECTS = [
     title: "Compact’d",
     label: "Digital Media Major Project",
     cover: "assets/compactd_cover.png",
-    year: "",
-    role: "",
-    tools: "",
-    details: ["Write about the idea, your process and the outcome here."],
-    images: [],
+    hero: "assets/compactd/compactd-banner.jpg",
+    year: "2026",
+    role: "Environment design: 2D illustration, 3D assets & textures",
+    tools: "Procreate, Blender, Unity",
+    details: [
+      "Compact’d is an immersive survival game about the never-ending battle against waste and landfill buildup. Players take the driver’s seat of a landfill compactor and push back the trash slowly swarming their play area, compacting it into the heap before they’re overwhelmed.",
+      "We wanted to show how much plastic waste ends up in landfill by making the game itself overwhelming, and the immersion is pushed further by a custom controller inspired by a compactor’s control panel. Underneath the message, the main goal was to be fun and replayable, with an intense atmosphere that makes you want another go.",
+    ],
+    video: "LzgLZlBa38s",
+    sections: [
+      {
+        label: "overview",
+        heading: "Survive the swarm",
+        text: [
+          "Trash crawls in from the edge of the play area and the heap closes in, with the compactor’s blade as the only thing holding it back. Seagulls, exploding hotspots and a day–night cycle keep interrupting the driving and pushing, so the pressure builds the longer you survive.",
+          "My part was the environment: the 2D illustrations, 3D assets and textures that make up the landfill, designed to support the gameplay rather than compete with it.",
+        ],
+        images: [ci("poster", "Compact’d key art", "Compact’d key art")],
+      },
+      {
+        label: "environment",
+        heading: "A landfill with a clear identity",
+        text: [
+          "The environment needed to suit fast-paced gameplay and give the game a recognisable look: a stylised, cartoon-inspired landfill with exaggerated shapes and playful details, interesting to look at without tipping into realism.",
+          "To build it I mixed two approaches. Scenery such as warning signs and barriers was drawn as 2D illustrations in Procreate and placed on flat planes in Unity, while key assets like the compactor were modelled in 3D in Blender. Combining the two gave the scene variety and depth without having to model every single element.",
+        ],
+        images: [
+          ci(
+            "illustrations-signs",
+            "Warning signs and barrier illustrations",
+            "2D illustrations made in Procreate",
+            true,
+          ),
+          ci(
+            "blender-compactor",
+            "The compactor modelled in Blender",
+            "Compactor model made in Blender",
+            true,
+          ),
+          ci(
+            "unity-scene",
+            "The landfill scene in Unity",
+            "The landfill scene in Unity",
+            true,
+          ),
+        ],
+      },
+      {
+        label: "textures",
+        heading: "Dirty, but still fun",
+        text: [
+          "The biggest challenge was texture. A landfill should look dark, dirty and worn, but colours that were too dark or dull made the game feel depressing, which went against the goal of a playful, replayable experience. I tested lots of colour combinations, surface details and textures to land on something rough and worn that still felt fun.",
+          "The other balance was detail versus readability. Because trash constantly moves toward the player, busy floor details could be mistaken for gameplay obstacles. I kept the central driving space relatively clear, kept the variation around the edges, and checked everything in Unity from the player’s point of view so the floor, compactor and trash worked together.",
+        ],
+        images: [
+          ci(
+            "texture-tests",
+            "Floor texture tests in different colour palettes",
+            "Floor texture tests",
+            true,
+          ),
+        ],
+      },
+      {
+        label: "gameplay",
+        heading: "Push back or be buried",
+        text: [
+          "Compact’d is built in Unity around one simple loop: drive the compactor and push back the trash heading for you. Early playtests showed the goal was instantly clear, since people see something coming and instinctively push against it, but the steering felt clunky, so it was refined throughout development.",
+          "That prototype grew into a polygon-shaped trash pile generated at runtime around the play area. Trash crawls in from the border, drops onto an edge and snaps to it, and when the truck pushes it, the wall moves back. Testing showed trash catching on the truck and edges overlapping until objects vanished, which was fixed with a minimum edge size and rectangular colliders on every trash piece.",
+          "The gameplay systems were programmed by Alyssa. I designed the environment to sit around them.",
+        ],
+        images: [
+          ci(
+            "prototype-cubes",
+            "First prototype with moving cubes",
+            "First prototype: pushing moving cubes away",
+            true,
+          ),
+          ci(
+            "polygon-sketch",
+            "Sketch of the polygon trash pile system",
+            "Initial sketch of the polygon system",
+          ),
+          ci(
+            "polygon-unity",
+            "The polygon trash pile system in Unity",
+            "The system running in Unity",
+          ),
+        ],
+      },
+      {
+        label: "hazards",
+        heading: "Hazards, difficulty and a fairer fail state",
+        text: [
+          "An EventsHandler scales the hazards alongside the closing polygon. Seagulls swoop in, circle the truck and stun the player, and flashing red circles on the floor explode after a few seconds and stun too. Both can be avoided, but it gets harder over time. A day–night cycle asks players to switch the headlights on and off at the right moments or take a movement penalty.",
+          "The first fail state, three pieces of trash touching the truck, felt unfair: players lost instantly when they rushed into a pile even with plenty of space behind them. It became three pieces of trash inside an invisible border around the truck for two seconds, giving players time to push them away. Explosions also cost one of three health points, shown as the compactor’s blade, and after three hits the blade is gone for good and the run ends as the trash closes in.",
+        ],
+        images: [
+          ci(
+            "eventshandler",
+            "EventsHandler object and settings in Unity",
+            "EventsHandler: the GameObject that manages difficulty scaling",
+            true,
+          ),
+          ci(
+            "event-explosion",
+            "Red explosion warning circle on the floor",
+            "Explosion warning",
+          ),
+          ci("event-night", "Night-time scene in the game", "Day–night cycle"),
+        ],
+      },
+      {
+        label: "graphics",
+        heading: "From paper sketches to a green compactor",
+        text: [
+          "The graphics started as paper sketches, then became digital designs in Clip Studio Paint, Photoshop and Illustrator after peer feedback. Sketching on paper let everyone pitch in and kept the style consistent, including the trash assets, which went from concept sketches to the 3D models you push around in the game.",
+          "The look changed a lot between the ACMI Audience Lab prototype and the final game. The prototype used a blue and grey palette, and the final graphics moved to light greens to match the compactor.",
+        ],
+        images: [
+          ci(
+            "trash-sketches",
+            "Concept sketches of the trash assets",
+            "Trash asset concept sketches",
+            true,
+          ),
+          ci("logo-prototype", "Prototype title logo", "Prototype title logo"),
+          ci("logo-final", "Final title logo", "Final title logo"),
+        ],
+      },
+      {
+        label: "health",
+        heading: "Health shown as the blade",
+        layout: "three",
+        text: [
+          "The last graphics designed were the health icons, and the trickiest because of the bucket’s unusual shape and perspective. Traffic-light colours make it obvious at a glance how many lives are left.",
+        ],
+        images: [
+          ci("life-green", "Green health icon", "3 health"),
+          ci("life-orange", "Orange health icon", "2 health"),
+          ci("life-red", "Red health icon", "1 health"),
+        ],
+      },
+      {
+        label: "controller",
+        heading: "A controller built like a compactor console",
+        layout: "three",
+        text: [
+          "To put players in the driver’s seat, the game is played on a custom controller inspired by a compactor’s console. It was designed in Illustrator and laser-cut from plywood so parts could be tweaked quickly, then wired by hand to an Arduino. The layout is based on one of the CODE lab’s own controllers, reinterpreted to look like a real compactor console.",
+          "The prototype for the ACMI Audience Lab had just the core functions: a joystick, two buttons, a switch and a lever, each mapped to a game mechanic. It was taped together and labelled with sticky notes, which made it look like something that had been repaired over time.",
+        ],
+        images: [
+          ci(
+            "controller-wiring",
+            "Controller wiring with Arduino",
+            "Hand-soldered wiring",
+          ),
+          ci(
+            "controller-prototype",
+            "Prototype controller",
+            "ACMI Audience Lab prototype",
+          ),
+          ci(
+            "controller-prototype-lever",
+            "Prototype controller and its loose lever",
+            "The prototype’s loose side lever",
+          ),
+        ],
+      },
+      {
+        label: "testing",
+        heading: "Feedback from the ACMI Audience Lab",
+        text: [
+          "Testing at the ACMI Audience Lab showed the side lever was too loose: people flicked it rather than feeling a real mechanical action. It was redesigned to be stiffer and more central, clamped to the side, so you feel like you’re raising and lowering the compacting arm.",
+          "The final controller adds a new faceplate with laser-burnt decals based on real icons from trucks and cars, so every function is clear. It’s held together with screws and glue, which keeps the inside accessible for fixes.",
+        ],
+        images: [
+          ci(
+            "controller-final-1",
+            "Final controller with the lever lowered",
+            "Final controller: lever down",
+          ),
+          ci(
+            "controller-final-2",
+            "Final controller with the lever raised and horn light on",
+            "Lever raised, horn light on",
+          ),
+        ],
+      },
+      {
+        label: "sound",
+        heading: "Music to Compact to",
+        text: [
+          "The soundtrack is a fast, upbeat drum and bass track made in Ableton Live to keep players motivated as they compact trash and survive for as long as possible. It has three distinct sections with build-ups, heavy bass and drums and MIDI piano melodies, and it peaks with the heaviest drums and melody towards the end.",
+          "Sound effects for the truck, seagulls and explosions came from royalty-free sites such as Pixabay, adding to the immersion.",
+        ],
+        images: [
+          ci(
+            "ableton",
+            "The Ableton Live session for the soundtrack",
+            "The soundtrack in Ableton Live",
+            true,
+          ),
+        ],
+      },
+      {
+        label: "exhibition",
+        heading: "On show at ACMI",
+        layout: "three",
+        equal: true,
+        ratio: "3/4",
+        text: [
+          "Compact’d was presented at ACMI, which gave us the chance to watch people play it on the custom controller and see how they responded to the game in front of a real audience.",
+        ],
+        images: [
+          ci("acmi-1", "Compact’d on show at ACMI"),
+          ci("acmi-2", "Compact’d on show at ACMI"),
+          ci("acmi-3", "Compact’d on show at ACMI"),
+        ],
+      },
+      {
+        label: "grad show",
+        heading: "Digital Media Grad Show",
+        layout: "mosaic",
+        equal: true,
+        ratio: "4/3",
+        text: [
+          "Compact’d was also part of the Digital Media Grad Show, shown alongside the other major projects from our cohort.",
+        ],
+        images: [
+          {
+            ...ci("gradshow-1", "Compact’d at the Digital Media Grad Show"),
+            tall: true,
+          },
+          ci("gradshow-2", "Compact’d at the Digital Media Grad Show"),
+          ci("gradshow-3", "Compact’d at the Digital Media Grad Show"),
+          ci("gradshow-4", "Compact’d at the Digital Media Grad Show"),
+          ci("gradshow-5", "Compact’d at the Digital Media Grad Show"),
+        ],
+      },
+    ],
+    credits: [
+      "Group project for the Digital Media Major Project, developed with the CODE lab as client and tested at the ACMI Audience Lab.",
+      "Roles: Kaitlyn — environment design (2D illustrations, 3D assets, textures). Tate — custom controller (design, laser cutting, wiring), project management and client liaison. James — UI/UX graphics, controller decals, garbage pile textures, trash concept sketches, music and sound design. Alyssa — Unity development (truck controls, trash interactions, polygon trash pile, events, difficulty scaling), logo refinement and instructional UI.",
+      "Sound effects sourced from Pixabay.",
+      "Special thanks to Brandon Sun for the support throughout the project.",
+    ],
   },
   {
     slug: "huttons-paradox",
@@ -339,7 +587,7 @@ window.PROJECTS = [
     hero: H + "hero.jpg",
     year: "2026",
     role: "Conceptual research & generative visuals",
-    tools: "TouchDesigner, Blender, After Effects, AI motion",
+    tools: "TouchDesigner, Blender, After Effects, Premiere Pro",
     details: [
       "Hutton’s Paradox is the problematic idea that we can prove when we are dreaming, but can never truly prove we are awake. Using the “Immersive” theme, this video places the viewer directly inside a fragile, shifting reality.",
       "Inspired by Zhuangzi’s butterfly dream, it follows two parallel perspectives, the Sleeper and the Butterfly. Instead of physical bodies they appear as fields of light and floating particles. Solid landscapes slowly dissolve into dust and digital noise, leaving the audience with one final question: Who is dreaming whom?",
@@ -523,7 +771,7 @@ window.PROJECTS = [
     ],
     credits: [
       "Group project with Thai Thuc Minh Huyen, for Digital Facades at the School of Communication & Design, RMIT University.",
-      "Roles: Kaitlyn — conceptual research, generative visuals (TouchDesigner, AI motion). Minh Huyen — conceptual research, compositing.",
+      "Roles: Kaitlyn — conceptual research, generative visuals, compositing. Minh Huyen — conceptual research, generative visuals.",
       "Sources: Hutton’s Paradox (Paradox Parkway); The Butterfly Dream (The Philosophy Foundation); Homecoming (UABB 2025 Hong Kong); Walking Through Cherry Blossoms (Benjamin Bardou, ArtStation).",
     ],
   },

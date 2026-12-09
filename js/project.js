@@ -44,6 +44,7 @@
   const fig = (im, title) =>
     '<figure class="reveal' +
     (im.wide ? " wide" : "") +
+    (im.tall ? " tall" : "") +
     '">' +
     img(im.src, im.alt || title, true) +
     (im.caption ? "<figcaption>" + esc(im.caption) + "</figcaption>" : "") +
@@ -132,6 +133,7 @@
       (images || []).length
         ? '<div class="proj-imgs' +
           (s.layout === "three" ? " three" : "") +
+          (s.layout === "mosaic" ? " mosaic" : "") +
           (s.equal ? " equal" : "") +
           '"' +
           (s.ratio && /^\d+\/\d+$/.test(s.ratio)

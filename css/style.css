@@ -957,6 +957,23 @@ h1 {
 .proj-imgs.three {
   grid-template-columns: repeat(3, 1fr);
 }
+/* mosaic: one tall image (first) beside a 2-column grid of the others */
+.proj-imgs.mosaic {
+  grid-template-columns: repeat(3, 1fr);
+}
+.proj-imgs.mosaic .tall {
+  grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+}
+.proj-imgs.mosaic .tall img,
+.proj-imgs.mosaic .tall .ph {
+  flex: 1 1 0;
+  min-height: 0;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
 .proj-imgs.equal img {
   aspect-ratio: var(--ar, 16/9);
   object-fit: cover;
@@ -1134,8 +1151,18 @@ h1 {
   .proj-sec,
   .proj-imgs,
   .gallery,
-  .proj-imgs.three {
+  .proj-imgs.three,
+  .proj-imgs.mosaic {
     grid-template-columns: 1fr;
+  }
+  .proj-imgs.mosaic .tall {
+    grid-row: auto;
+  }
+  .proj-imgs.mosaic .tall img,
+  .proj-imgs.mosaic .tall .ph {
+    flex: none;
+    height: auto;
+    aspect-ratio: 3/4;
   }
   .proj-hero {
     min-height: 74svh;
