@@ -36,7 +36,9 @@
           io.unobserve(e.target);
         }
       }),
-    { threshold: 0.15 },
+    // threshold 0 + a small bottom margin: tall sections (e.g. long image galleries on a phone)
+    // can never show 15% of their height at once, so they used to stay hidden
+    { threshold: 0, rootMargin: "0px 0px -8% 0px" },
   );
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
   window.observeReveals = (root) =>
@@ -114,6 +116,9 @@
       const copy = dupe(group);
       copy.removeAttribute("id");
       marquee.appendChild(copy);
+      // Each card is moved on its own. Moving the whole row creates one very wide layer,
+      // which iOS Safari/iPad render with repeated, overlapping text.
+      const cards = [...marquee.querySelectorAll(".card")];
 
       const SPEED = 45; // pixels per second: raise for faster, lower for slower
       const HOVER_SPEED = 0.2; // speed while the mouse is over the row (1 = no slowdown, 0 = stop)
@@ -124,7 +129,8 @@
         hovering = false,
         dragging = false;
       const draw = (setRange = true) => {
-        marquee.style.transform = `translate3d(${-x}px,0,0)`;
+        const t = `translate3d(${-x}px,0,0)`;
+        for (let i = 0; i < cards.length; i++) cards[i].style.transform = t;
         show(
           x / loop,
           Math.round(x / (loop / group.children.length)) % total,
