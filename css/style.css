@@ -129,11 +129,6 @@ section {
   place-items: center;
   transition: transform 0.9s var(--ease) 0.1s;
 }
-.loader img {
-  width: clamp(110px, 16vw, 170px);
-  height: auto;
-  animation: pulse 1s ease both;
-}
 .loaded .loader {
   transform: translateY(-100%);
 }
@@ -172,14 +167,71 @@ section {
   display: block;
   line-height: 0;
 }
-.wordmark img {
-  width: 46px;
-  height: 46px;
+/* blinking logo: two poses stacked; the second one flashes in and out */
+.blink {
+  /* both poses sit in the same grid cell; the images size themselves from their own
+     proportions (height:auto), so the logo can never be stretched */
+  display: grid;
+}
+.blink img {
+  grid-area: 1 / 1;
   display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+}
+.blink .blink-alt {
+  opacity: 0;
+  animation: blink-flash var(--blink-cycle, 4s) infinite;
+}
+@keyframes blink-flash {
+  0%,
+  88% {
+    opacity: 0;
+  }
+  90%,
+  95% {
+    opacity: 1;
+  }
+  97%,
+  100% {
+    opacity: 0;
+  }
+}
+.blink-nav {
+  width: 54px;
   transition: transform 0.6s var(--ease);
 }
-.wordmark:hover img {
-  transform: rotate(-12deg) scale(1.08);
+.wordmark:hover .blink-nav {
+  transform: rotate(-8deg) scale(1.08);
+}
+.blink-loader {
+  --blink-cycle: 1.2s;
+  width: clamp(120px, 18vw, 190px);
+  animation: pulse 1s ease both;
+}
+.blink-loader .blink-alt {
+  animation-name: blink-flash-loader;
+}
+@keyframes blink-flash-loader {
+  0%,
+  45% {
+    opacity: 0;
+  }
+  50%,
+  75% {
+    opacity: 1;
+  }
+  80%,
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blink .blink-alt {
+    animation: none;
+  }
 }
 .nav nav {
   display: flex;

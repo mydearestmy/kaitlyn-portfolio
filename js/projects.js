@@ -331,7 +331,7 @@ window.PROJECTS = [
     title: "Compact’d",
     label: "Digital Media Major Project",
     cover: "assets/compactd_cover.png",
-    hero: "assets/compactd-banner.png",
+    hero: "assets/compactd/compactd-banner.jpg",
     year: "2026",
     role: "Environment design: 2D illustration, 3D assets & textures",
     tools: "Procreate, Blender, Unity",
