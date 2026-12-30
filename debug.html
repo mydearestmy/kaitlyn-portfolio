@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kaitlyn — Digital Media Designer</title>
+    <meta
+      name="description"
+      content="Kaitlyn is a digital media creator crafting immersive 3D, motion, and web experiences."
+    />
+    <meta property="og:title" content="Kaitlyn — Digital Media Designer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Kaitlyn — 3D modeling, rendering, motion design, videography, and web design."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Noto+Sans+KR:wght@900&family=Noto+Sans+SC:wght@900&family=Noto+Serif+SC:wght@900&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Carousel diagnostic</title>
+    <style>
+      html,
+      body,
+      main {
+        overflow-x: hidden;
+        max-width: 100vw;
+      }
+      html.no-noise body::after {
+        display: none !important;
+      }
+      html.no-halftone body::before {
+        display: none !important;
+      }
+      html.no-disc .disc {
+        display: none !important;
+      }
+      html.no-record-anim .card .record {
+        animation: none !important;
+      }
+      html.no-fade .track-wrap::before,
+      html.no-fade .track-wrap::after {
+        display: none !important;
+      }
+      html.no-label .meta span::before {
+        content: "" !important;
+      }
+      html.no-ticker .ticker-in {
+        animation: none !important;
+      }
+      html.no-sleeve .sleeve {
+        display: none !important;
+      }
+      html.no-filter h2 {
+        filter: none !important;
+      }
+      .dbg {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1000;
+        background: #111;
+        color: #fff;
+        font:
+          13px/1.3 system-ui,
+          sans-serif;
+        padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+        border-top: 2px solid #f00;
+      }
+      .dbg p {
+        margin: 0 0 6px;
+        opacity: 0.8;
+      }
+      .dbg .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .dbg button {
+        font: inherit;
+        padding: 8px 10px;
+        border-radius: 8px;
+        border: 1px solid #666;
+        background: #222;
+        color: #fff;
+      }
+      .dbg button.on {
+        background: #0a5;
+        border-color: #0a5;
+      }
+      body {
+        padding-bottom: 190px;
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="rough" x="-10%" y="-25%" width="120%" height="150%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".035"
+          numOctaves="2"
+          result="n"
+        />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="5" />
+      </filter>
+    </svg>
+    <main>
+      <div class="ticker" aria-hidden="true" translate="no">
+        <div class="ticker-in">
+          <span
+            >ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+            ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+            ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+            ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦ </span
+          ><span
+            >ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+            ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+            ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+            ケイトリン ✦ 作品集 ✦ DIGITAL MEDIA DESIGNER ✦ ARCHIVE 2026 ✦
+          </span>
+        </div>
+      </div>
+
+      <section class="projects" id="projects">
+        <div class="wrap head">
+          <p class="mono reveal">✦ Selected work / Archive</p>
+          <h2 class="reveal">
+            Projects<span class="stamp" aria-hidden="true">作品</span>
+          </h2>
+        </div>
+
+        <div class="track-wrap">
+          <div class="track" id="track">
+            <div class="marquee" id="marquee">
+              <div class="group" id="group">
+                <!-- To add a project: copy one <article class="card"> block below, edit the text/image,
+           and set href="#your-slug". Then add a matching entry (same slug) in js/projects.js -->
+
+                <article class="card">
+                  <a href="#memory-box">
+                    <div class="cover">
+                      <div class="disc">
+                        <div class="record"><div class="label"></div></div>
+                      </div>
+                      <div class="sleeve">
+                        <img
+                          src="assets/memorybox_cover.png"
+                          alt="Memory Box"
+                        />
+                      </div>
+                    </div>
+                    <div class="meta">
+                      <span>University project</span>
+                      <h3>Memory Box</h3>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card">
+                  <a href="#photography">
+                    <div class="cover">
+                      <div class="disc">
+                        <div class="record"><div class="label"></div></div>
+                      </div>
+                      <div class="sleeve">
+                        <img
+                          src="assets/photography_cover.png"
+                          alt="Photography"
+                        />
+                      </div>
+                    </div>
+                    <div class="meta">
+                      <span>Personal</span>
+                      <h3>Photography</h3>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card">
+                  <a href="#a-glimpse-of-sydney">
+                    <div class="cover">
+                      <div class="disc">
+                        <div class="record"><div class="label"></div></div>
+                      </div>
+                      <div class="sleeve">
+                        <img
+                          src="assets/glimpseofsydney_cover.png"
+                          alt="Glimpse of Sydney"
+                        />
+                      </div>
+                    </div>
+                    <div class="meta">
+                      <span>Personal</span>
+                      <h3>A Glimpse of Sydney</h3>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card">
+                  <a href="#compactd">
+                    <div class="cover">
+                      <div class="disc">
+                        <div class="record"><div class="label"></div></div>
+                      </div>
+                      <div class="sleeve">
+                        <img src="assets/compactd_cover.png" alt="Compact'd" />
+                      </div>
+                    </div>
+                    <div class="meta">
+                      <span>Digital Media Major Project</span>
+                      <h3>Compact’d</h3>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card">
+                  <a href="#huttons-paradox">
+                    <div class="cover">
+                      <div class="disc">
+                        <div class="record"><div class="label"></div></div>
+                      </div>
+                      <div class="sleeve">
+                        <img
+                          src="assets/huttonparadox_cover.png"
+                          alt="Hutton's Paradox"
+                        />
+                      </div>
+                    </div>
+                    <div class="meta">
+                      <span>University Project</span>
+                      <h3>Hutton’s Paradox</h3>
+                    </div>
+                  </a>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="wrap scrub">
+          <input
+            class="slider"
+            id="slider"
+            type="range"
+            min="0"
+            max="1000"
+            step="1"
+            value="0"
+            aria-label="Slide to browse projects"
+          />
+        </div>
+      </section>
+    </main>
+    <div class="dbg">
+      <p>
+        Look at the card titles. Is the text doubled? Then tap buttons below
+        (green = switched OFF) and see if it clears. Tell Claude which button
+        fixed it.
+      </p>
+      <div class="row" id="btns"></div>
+    </div>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var track = document.getElementById("track"),
+          group = document.getElementById("group"),
+          marquee = document.getElementById("marquee");
+        var copy = group.cloneNode(true);
+        copy.removeAttribute("id");
+        marquee.appendChild(copy);
+        var cards = [].slice.call(marquee.querySelectorAll(".card"));
+        var loop = group.offsetWidth,
+          x = 0,
+          last = performance.now(),
+          mode = "row";
+        function draw() {
+          marquee.style.transform = "";
+          track.scrollLeft = 0;
+          cards.forEach(function (c) {
+            c.style.transform = "";
+          });
+          if (mode === "row")
+            marquee.style.transform = "translate3d(" + -x + "px,0,0)";
+          else if (mode === "cards")
+            cards.forEach(function (c) {
+              c.style.transform = "translate3d(" + -x + "px,0,0)";
+            });
+          else if (mode === "scroll") track.scrollLeft = x;
+        }
+        function frame(t) {
+          var dt = Math.min(t - last, 50) / 1000;
+          last = t;
+          if (mode !== "off") {
+            x = (x + 45 * dt) % loop;
+            draw();
+          }
+          requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+        var modes = [
+          ["row", "Move: whole row"],
+          ["cards", "Move: each card"],
+          ["scroll", "Move: scroll"],
+          ["off", "Move: OFF (static)"],
+        ];
+        var mi = 0,
+          btns = document.getElementById("btns");
+        var mb = document.createElement("button");
+        function setMode() {
+          mode = modes[mi][0];
+          mb.textContent = modes[mi][1];
+          mb.className = mode === "off" ? "on" : "";
+          if (mode === "off") draw();
+        }
+        mb.onclick = function () {
+          mi = (mi + 1) % modes.length;
+          setMode();
+        };
+        btns.appendChild(mb);
+        setMode();
+        [
+          ["no-noise", "Grain overlay"],
+          ["no-halftone", "Dot shading"],
+          ["no-disc", "Vinyl discs"],
+          ["no-record-anim", "Disc spin anim"],
+          ["no-sleeve", "Cover images"],
+          ["no-fade", "Edge fade"],
+          ["no-label", "No.01 labels"],
+          ["no-ticker", "Top ticker anim"],
+          ["no-filter", "Rough filter"],
+        ].forEach(function (b) {
+          var el = document.createElement("button");
+          el.textContent = b[1] + ": ON";
+          el.onclick = function () {
+            var off = root.classList.toggle(b[0]);
+            el.textContent = b[1] + (off ? ": OFF" : ": ON");
+            el.className = off ? "on" : "";
+          };
+          btns.appendChild(el);
+        });
+        document.getElementById("year") &&
+          (document.getElementById("year").textContent =
+            new Date().getFullYear());
+      })();
+    </script>
+  </body>
+</html>
