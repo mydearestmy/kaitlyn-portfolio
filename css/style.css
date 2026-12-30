@@ -527,24 +527,33 @@ h1 {
   margin: 0 0 14px;
   color: var(--pink);
 }
+/* The edge fade is two gradient overlays instead of a mask: masking a row of moving
+   content makes iOS Safari draw its text twice. */
+.track-wrap {
+  position: relative;
+}
+.track-wrap::before,
+.track-wrap::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 6%;
+  z-index: 3;
+  pointer-events: none;
+}
+.track-wrap::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--black), transparent);
+}
+.track-wrap::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--black), transparent);
+}
 .track {
   --gap: clamp(30px, 5vw, 80px);
   overflow: hidden;
   padding: 20px 0 40px;
-  -webkit-mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 6%,
-    #000 94%,
-    transparent
-  );
-  mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 6%,
-    #000 94%,
-    transparent
-  );
 }
 .marquee {
   display: flex;

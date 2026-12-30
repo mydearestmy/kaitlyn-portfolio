@@ -116,9 +116,12 @@
       const copy = dupe(group);
       copy.removeAttribute("id");
       marquee.appendChild(copy);
-      // Each card is moved on its own. Moving the whole row creates one very wide layer,
-      // which iOS Safari/iPad render with repeated, overlapping text.
-      const cards = [...marquee.querySelectorAll(".card")];
+      // Safari and every iOS browser (all WebKit) draw the sliding row's text twice when the row is
+      // moved with a CSS transform, so there the track is scrolled instead. Other browsers keep the
+      // transform, which is smoother on low-resolution screens.
+      const ua = navigator.userAgent;
+      const webkit =
+        /AppleWebKit/.test(ua) && !/Chrome|Chromium|Edg|Android/.test(ua);
 
       const SPEED = 45; // pixels per second: raise for faster, lower for slower
       const HOVER_SPEED = 0.2; // speed while the mouse is over the row (1 = no slowdown, 0 = stop)
@@ -129,8 +132,8 @@
         hovering = false,
         dragging = false;
       const draw = (setRange = true) => {
-        const t = `translate3d(${-x}px,0,0)`;
-        for (let i = 0; i < cards.length; i++) cards[i].style.transform = t;
+        if (webkit) track.scrollLeft = x;
+        else marquee.style.transform = `translate3d(${-x}px,0,0)`;
         show(
           x / loop,
           Math.round(x / (loop / group.children.length)) % total,
